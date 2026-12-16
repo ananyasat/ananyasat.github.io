@@ -1,16 +1,17 @@
 
 ---
 name: "Behind Urbana's Rental Doors: What Housing Inspections Reveal"
+layout: page
+published: true
 tools: [Python, Pandas, Altair, HTML, vega-lite]
 description: An interactive exploration of rental inspections in Urbana.
-permalink: /projects/final-project
+permalink: /projects/final-project/
 custom_js:
   - vega.min
   - vega-lite.min
   - vega-embed.min
   - justcharts
 ---
-
 # Behind Urbana's Rental Doors: What Housing Inspections Reveal
 
 **By Ananya Satheesh**
