@@ -2,7 +2,8 @@
 ---
 name: "Behind Urbana's Rental Doors: What Housing Inspections Reveal"
 tools: [Python, Pandas, Altair, HTML, vega-lite]
-description: An interactive exploration of rental inspection records and housing tenure in Urbana, Illinois.
+description: An interactive exploration of rental inspections in Urbana.
+permalink: /projects/final-project
 custom_js:
   - vega.min
   - vega-lite.min
