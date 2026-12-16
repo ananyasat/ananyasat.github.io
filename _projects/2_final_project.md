@@ -1,4 +1,3 @@
-
 ---
 name: "Behind Urbana's Rental Doors: What Housing Inspections Reveal"
 layout: page
